@@ -1,0 +1,7 @@
+.env
+venv/
+__pycache__/
+uploaded_pdfs/
+*.pyc
+*.pyo
+.DS_Store
